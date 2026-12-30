@@ -18,6 +18,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 06 | User ID controlled by request parameter, with unpredictable user IDs | Access Control | [06-User-ID-Controlled-By-Request-Parameter-Unpredictable-User-IDs](access-control/06-User-ID-Controlled-By-Request-Parameter-Unpredictable-User-IDs/README.md) |
 | 07 | User ID controlled by request parameter with data leakage in redirect | Access Control | [07-User-ID-Controlled-By-Request-Parameter-With-Data-Leakage-In-Redirect](access-control/07-User-ID-Controlled-By-Request-Parameter-With-Data-Leakage-In-Redirect/README.md) |
 | 09 | Insecure direct object references | Access Control | [09-Insecure-Direct-Object-References](access-control/09-Insecure-Direct-Object-References/README.md) |
+| 10 | URL-based access control can be circumvented | Access Control | [10-URL-Based-Access-Control-Can-Be-Circumvented](access-control/10-URL-Based-Access-Control-Can-Be-Circumvented/README.md) |
 
 ### Technical Stack
 

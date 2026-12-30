@@ -20,6 +20,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 09 | Insecure direct object references | Access Control | [09-Insecure-Direct-Object-References](access-control/09-Insecure-Direct-Object-References/README.md) |
 | 10 | URL-based access control can be circumvented | Access Control | [10-URL-Based-Access-Control-Can-Be-Circumvented](access-control/10-URL-Based-Access-Control-Can-Be-Circumvented/README.md) |
 | 11 | Method-based access control can be circumvented | Access Control | [11-Method-Based-Access-Control-Can-Be-Circumvented](access-control/11-Method-Based-Access-Control-Can-Be-Circumvented/README.md) |
+| 12 | Multi-step process with no access control on one step | Access Control | [12-Multi-Step-Process-With-No-Access-Control-On-One-Step](access-control/12-Multi-Step-Process-With-No-Access-Control-On-One-Step/README.md) |
 
 ### Technical Stack
 

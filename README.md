@@ -16,6 +16,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 04 | User role can be modified in user profile | Access Control | [04-User-Role-Can-Be-Modified-In-User-Profile](access-control/04-User-Role-Can-Be-Modified-In-User-Profile/README.md) |
 | 05 | User ID controlled by request parameter | Access Control | [05-User-ID-Controlled-By-Request-Parameter](access-control/05-User-ID-Controlled-By-Request-Parameter/README.md) |
 | 06 | User ID controlled by request parameter, with unpredictable user IDs | Access Control | [06-User-ID-Controlled-By-Request-Parameter-Unpredictable-User-IDs](access-control/06-User-ID-Controlled-By-Request-Parameter-Unpredictable-User-IDs/README.md) |
+| 07 | User ID controlled by request parameter with data leakage in redirect | Access Control | [07-User-ID-Controlled-By-Request-Parameter-With-Data-Leakage-In-Redirect](access-control/07-User-ID-Controlled-By-Request-Parameter-With-Data-Leakage-In-Redirect/README.md) |
 
 ### Technical Stack
 

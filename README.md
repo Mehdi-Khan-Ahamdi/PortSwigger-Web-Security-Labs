@@ -1,2 +1,21 @@
-# PortSwigger-Web-Security-Labs
-Structured write-ups, HTTP evidence, and remediation notes for PortSwigger Web Security Academy labs.
+# PortSwigger Web Security Labs — Access Control
+
+Structured lab write-ups, HTTP request/response observations, and remediation notes from PortSwigger Web Security Academy.
+
+### Scope & Methodology
+
+Each lab directory documents the vulnerability summary, key indicators observed through Burp Suite and browser developer tools, step-by-step verification evidence, and defensive mitigation recommendations.
+
+### Solved Labs
+
+| ID | Lab Title | Category | Write-up |
+| --- | --- | --- | --- |
+| 01 | Unprotected admin functionality | Access Control | [01-Unprotected-Admin-Functionality](access-control/01-Unprotected-Admin-Functionality/README.md) |
+| 02 | Unprotected admin functionality with unpredictable URL | Access Control | [02-Unprotected-Admin-Functionality-Unpredictable-URL](access-control/02-Unprotected-Admin-Functionality-Unpredictable-URL/README.md) |
+| 03 | User role controlled by request parameter | Access Control | [03-User-Role-Controlled-By-Request-Parameter](access-control/03-User-Role-Controlled-By-Request-Parameter/README.md) |
+
+### Technical Stack
+
+- **Web Proxy & Inspection:** Burp Suite (Proxy, Repeater), Browser DevTools
+- **Target Focus:** Broken Access Control, Forced Browsing, Client-Side Parameter Manipulation
+- **Reporting Format:** Summary, Evidence Table, Reproduction Steps, Remediation

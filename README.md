@@ -13,7 +13,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 01 | Unprotected admin functionality | Access Control | [01-Unprotected-Admin-Functionality](access-control/01-Unprotected-Admin-Functionality/README.md) |
 | 02 | Unprotected admin functionality with unpredictable URL | Access Control | [02-Unprotected-Admin-Functionality-Unpredictable-URL](access-control/02-Unprotected-Admin-Functionality-Unpredictable-URL/README.md) |
 | 03 | User role controlled by request parameter | Access Control | [03-User-Role-Controlled-By-Request-Parameter](access-control/03-User-Role-Controlled-By-Request-Parameter/README.md) |
-
+| 04 | User role can be modified in user profile | Access Control | [04-User-Role-Can-Be-Modified-In-User-Profile](access-control/04-User-Role-Can-Be-Modified-In-User-Profile/README.md) |
 ### Technical Stack
 
 - **Web Proxy & Inspection:** Burp Suite (Proxy, Repeater), Browser DevTools

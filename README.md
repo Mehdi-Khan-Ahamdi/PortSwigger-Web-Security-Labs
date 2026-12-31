@@ -26,7 +26,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 12 | Multi-step process with no access control on one step | Access Control | [12-Multi-Step-Process-With-No-Access-Control-On-One-Step](access-control/12-Multi-Step-Process-With-No-Access-Control-On-One-Step/README.md) |
 | 13 | Referer-based access control | Access Control | [13-Referer-Based-Access-Control](access-control/13-Referer-Based-Access-Control/README.md) |
 
-### Authentication (4)
+### Authentication (5)
 
 | ID | Lab Title | Category | Write-up |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 02 | 2FA simple bypass | Authentication | [02-2FA-Simple-Bypass](authentication/02-2FA-Simple-Bypass/README.md) |
 | 03 | Password reset broken logic | Authentication | [03-Password-Reset-Broken-Logic](authentication/03-Password-Reset-Broken-Logic/README.md) |
 | 04 | Username enumeration via subtly different responses | Authentication | [04-Username-Enumeration-Via-Subtly-Different-Responses](authentication/04-Username-Enumeration-Via-Subtly-Different-Responses/README.md) |
+| 05 | Username enumeration via response timing | Authentication | [05-Username-Enumeration-Via-Response-Timing](authentication/05-Username-Enumeration-Via-Response-Timing/README.md) |
 
 ### Technical Stack
 

@@ -26,7 +26,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 12 | Multi-step process with no access control on one step | Access Control | [12-Multi-Step-Process-With-No-Access-Control-On-One-Step](access-control/12-Multi-Step-Process-With-No-Access-Control-On-One-Step/README.md) |
 | 13 | Referer-based access control | Access Control | [13-Referer-Based-Access-Control](access-control/13-Referer-Based-Access-Control/README.md) |
 
-### Authentication (6)
+### Authentication (7)
 
 | ID | Lab Title | Category | Write-up |
 | --- | --- | --- | --- |
@@ -36,6 +36,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 04 | Username enumeration via subtly different responses | Authentication | [04-Username-Enumeration-Via-Subtly-Different-Responses](authentication/04-Username-Enumeration-Via-Subtly-Different-Responses/README.md) |
 | 05 | Username enumeration via response timing | Authentication | [05-Username-Enumeration-Via-Response-Timing](authentication/05-Username-Enumeration-Via-Response-Timing/README.md) |
 | 06 | Broken brute-force protection, IP block | Authentication | [06-Broken-Brute-Force-Protection-IP-Block](authentication/06-Broken-Brute-Force-Protection-IP-Block/README.md) |
+| 07 | Username enumeration via account lock | Authentication | [07-Username-Enumeration-Via-Account-Lock](authentication/07-Username-Enumeration-Via-Account-Lock/README.md) |
 
 ### Technical Stack
 

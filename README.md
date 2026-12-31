@@ -23,6 +23,7 @@ Each lab directory documents the vulnerability summary, key indicators observed 
 | 11 | Method-based access control can be circumvented | Access Control | [11-Method-Based-Access-Control-Can-Be-Circumvented](access-control/11-Method-Based-Access-Control-Can-Be-Circumvented/README.md) |
 | 12 | Multi-step process with no access control on one step | Access Control | [12-Multi-Step-Process-With-No-Access-Control-On-One-Step](access-control/12-Multi-Step-Process-With-No-Access-Control-On-One-Step/README.md) |
 | 13 | Referer-based access control | Access Control | [13-Referer-Based-Access-Control](access-control/13-Referer-Based-Access-Control/README.md) |
+| 14 | Username enumeration via different responses | Authentication | [01-Username-Enumeration-Via-Different-Responses](authentication/01-Username-Enumeration-Via-Different-Responses/README.md) |
 
 ### Technical Stack
 
